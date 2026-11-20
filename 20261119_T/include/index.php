@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>優品辦公用品有限公司</title>
     <link rel="stylesheet" href="./css/style.css">
 </head>
+
 <body>
 
     <?php include_once "./inc/header.php" ?>
@@ -50,15 +52,28 @@
             <section class="section">
                 <h2>最新消息</h2>
                 <table>
-                    <tr><th>日期</th><th>內容</th></tr>
-                    <tr><td>2026-11-15</td><td>年終盤點特賣會開跑，指定文具全面 85 折</td></tr>
-                    <tr><td>2026-11-01</td><td>新進環保再生影印紙系列上架</td></tr>
-                    <tr><td>2026-10-20</td><td>企業會員線上採購系統全新改版</td></tr>
+                    <tr>
+                        <th>日期</th>
+                        <th>內容</th>
+                    </tr>
+                    <tr>
+                        <td>2026-11-15</td>
+                        <td>年終盤點特賣會開跑，指定文具全面 85 折</td>
+                    </tr>
+                    <tr>
+                        <td>2026-11-01</td>
+                        <td>新進環保再生影印紙系列上架</td>
+                    </tr>
+                    <tr>
+                        <td>2026-10-20</td>
+                        <td>企業會員線上採購系統全新改版</td>
+                    </tr>
                 </table>
             </section>
         </div>
     </main>
 
-    <?php include_once "./inc/footer.php";?>
+    <?php include_once "./inc/footer.php"; ?>
 </body>
+
 </html>
